@@ -70,7 +70,7 @@ export default function WeFooter() {
                 <FaLinkedin className="w-5 h-5" style={{ color: "var(--color-primary)" }} />
               </a>
               <a
-                href="https://www.instagram.com/celestius.cit?igsh=YWEydnNnOG9tNmV2"
+                href="https://www.instagram.com/celestius_cit/"
                 className="p-2 rounded-lg transition-all duration-200 hover:bg-[var(--color-dark)] hover:scale-110"
                 style={{ backgroundColor: "var(--color-dark)" }}
                 aria-label="Instagram"
